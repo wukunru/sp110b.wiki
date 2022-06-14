@@ -1,30 +1,19 @@
-## 使用Make編譯程序
-main.c
+# gcc
+## 直接編譯
 ```
-#include <stdio.h>
-#include "sum.h"
-int main() {
-int t = sum(10);
-printf("sum(10)=%d\n", t);
-}
+$ gcc main.c sum.c -o run
+$ ./run
 ```
-sum.c
+## 組合語言
 ```
-#include "sum.h"
+$ gcc -S main.c -o main.s
+$ gcc -S sum.c -o sum.s
+```
+## 指令
+r:run
 
-int sum(int n) {
-int s = 0;
-for (int i=0; i<=n; i++) {
-s=s+i;
-}
-return s;
-}
-```
-sum.h
-```
-int sum(int n);
-```
-編譯此代碼集合
-```
-$ gcc -o sum main.c sum.c -I.
-```
+n:next
+
+p:print
+
+b:break
