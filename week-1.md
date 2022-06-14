@@ -24,3 +24,7 @@ sum.h
 ```
 int sum(int n);
 ```
+編譯此代碼集合
+```
+$ gcc -o sum main.c sum.c -I.
+```
