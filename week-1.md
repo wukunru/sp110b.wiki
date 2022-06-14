@@ -9,11 +9,9 @@ $ ./run
 $ gcc -S main.c -o main.s
 $ gcc -S sum.c -o sum.s
 ```
-## 指令
+## gdb指令
 r:run
 
 n:next
-
-p:print
 
 b:break
