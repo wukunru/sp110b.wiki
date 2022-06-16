@@ -19,6 +19,33 @@ sudo yum makecache
 ```
 sudo yum -y install sqlite-devel
 ```
+## SQLite指令
+創建資料庫
+```
+sqlite3 DatebaseName.db
+```
+將SQLite輸出格式詳細點
+```
+.header on
+.mode column
+.timer on
+```
+檢查資料庫列表
+```
+.databases
+```
+退出SQLite
+```
+>.quit
+```
+導出資料庫
+```
+sqlite3 DatebaseName.db .dump > testDB.sql
+```
+導入資料庫
+```
+sqlite3 DatebaseName.db < testDB.sql
+```
 ## makefile一些特殊符號的用法
 $@ 表示目標文件
 
