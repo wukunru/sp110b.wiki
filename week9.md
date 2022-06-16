@@ -29,5 +29,10 @@
 5.使用者介面 :
   提供一個方便的操作環境，早期用命令列以指令方式使用電腦，現今被視窗介面取代。
 ```
+# 行程
+![ccc13](https://user-images.githubusercontent.com/79678032/174039644-c7881512-6510-4211-b519-801136d55f13.png)
+## 行程的狀態
+![ccc14](https://user-images.githubusercontent.com/79678032/174039722-fe3654dd-d73c-472c-bf23-8b01e3bd3de5.png)
+
 ## 參考資料
 https://sls.weco.net/node/21321
