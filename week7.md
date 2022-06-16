@@ -12,6 +12,13 @@ sudo yum makecache
 ```
 sudo yum -y install blas-devel
 ```
+## 在 CentOS 7 上使用 yum 安裝 sqlite-devel 
+```
+sudo yum makecache
+```
+```
+sudo yum -y install sqlite-devel
+```
 ## makefile一些特殊符號的用法
 $@ 表示目標文件
 
